@@ -1,0 +1,4 @@
+
+npx create-next-app@latest lace-and-pace
+cd lace-and-pace
+
